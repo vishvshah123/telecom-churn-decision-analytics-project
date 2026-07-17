@@ -1,0 +1,9 @@
+﻿__pycache__/
+.venv/
+models/*.joblib
+data/raw/*.csv
+data/processed/*.csv
+reports/*.csv
+reports/*.json
+outputs/
+
